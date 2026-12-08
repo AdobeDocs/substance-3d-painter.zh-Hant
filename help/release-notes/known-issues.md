@@ -33,18 +33,18 @@ ht-degree: 0%
 * `[Color Management]` 濾波器輸出未被妥善考量
 * `[Color Management]` 在 Linux 上使用 ACE 進行 HDR 色彩空間轉換會產生壓縮色彩
 
-* `[Mac]``[OpenPBR]`視口中具有特定次表面半徑縮放值的貼圖瑕疵
-* `[Mac]``[Baking]`烘焙模式視窗搭配籠子繪製時的效能問題
+* `[Mac]`&#x200B;`[OpenPBR]`視口中具有特定次表面半徑縮放值的貼圖瑕疵
+* `[Mac]`&#x200B;`[Baking]`烘焙模式視窗搭配籠子繪製時的效能問題
 * `[Mac]` 顯示設定中紋理過濾產生的 Mipmap 偏移不會產生任何影響
 
 * `[Shelf]` 如果放在具有特定名稱的資料夾中，資源會被錯誤使用。
-* `[Shelf]``[Substance]`使用者資料未被納入架架縮圖生成
+* `[Shelf]`&#x200B;`[Substance]`使用者資料未被納入架架縮圖生成
 
 * `[Shader]` 「camera_vp_matrix_inverse」參數未被識別
 * `[Shader]` user0 通道在特定著色器下永遠無法被讀取為 sRGB
 
-* `[Scripting]``[Javascript]` 在匯出函式中指定抖動參數時出現「Disbaled」字樣
-* `[Scripting]``[Python]` substance_painter.project 模組中的各種錯字
+* `[Scripting]`&#x200B;`[Javascript]` 在匯出函式中指定抖動參數時出現「Disbaled」字樣
+* `[Scripting]`&#x200B;`[Python]` substance_painter.project 模組中的各種錯字
 
 * `[Export]` GLTF 匯出時尺寸錯誤
 * `[Export]` 從專案匯出的 Sbsar 使用 OpenPBR 最終包含 ASM 使用情況
@@ -59,7 +59,7 @@ ht-degree: 0%
 * `[Viewport]` 將多邊形填色選取從一個視窗拖曳到另一個視窗，可能會導致視窗延遲
 
 * `[Python]` 部分已棄用函式會發出警告，但未說明其身份
-* `[Python]``[Documentation]` OpenPBR11 類別中列出的頻道名稱錯誤
+* `[Python]`&#x200B;`[Documentation]` OpenPBR11 類別中列出的頻道名稱錯誤
 
 * `[gltf]` 無法開啟透過 Babylon Exporter 匯出的檔案
 * `[Displacement]` 上色時出現故障
@@ -70,14 +70,14 @@ ht-degree: 0%
 * `[3D View]` 模板對複製物件無法使用
 * `[Resource updater]` 書架中同名的不同資源會被當作一個資源讀取
 * `[Sample]` 預覽範例中的相機損壞
-* `[Instancing]``[Projection]`在平面專案中選取一個實例時，會在另一個貼圖集上選取另一個平面專案
+* `[Instancing]`&#x200B;`[Projection]`在平面專案中選取一個實例時，會在另一個貼圖集上選取另一個平面專案
 * `[Slider]` 當游標離開視窗時，數值輸入會被取消選取
 * `[Anchor point]` 複製貼上遮罩內容時的參照損壞
 * `[Mesh export]` 不要考慮新的材質集名稱
 * `[Anchor Points]` 在產生器中使用時顏色錯誤
 * `[Bakers]` ID Map 烘焙器不考慮 3ds Max 2021 實體材質
 * `[UV Tiles]` 在與特定網格重疊的 UV 空間上沒有錯誤訊息
-* `[GLTF]``[Crash]`建立壓縮 gltf 檔案的專案會導致當機
+* `[GLTF]`&#x200B;`[Crash]`建立壓縮 gltf 檔案的專案會導致當機
 * `[UV Tile sequence]` 位置圖匯入不正確
 * `[UVTiles]` UV Tile 遮色片不會重新整理高度組合遮色片
 * `[Import]` 無法匯入具有「nan」值的 obj 檔案
@@ -91,7 +91,7 @@ ht-degree: 0%
 * `[Color management]` 當圖塊 1001 遺失時找不到色彩空間
 * `[Export mesh]` 位移未匯出特定 UV 圖塊時
 * `[RedHat]` 色彩選擇器問題
-* `[Regression]``[UI]`在 HD 螢幕上，右鍵選單太小
+* `[Regression]`&#x200B;`[UI]`在 HD 螢幕上，右鍵選單太小
 * `[Resources]` 匯入的網格地圖會被自動更新忽略
 * `[User Channels]` 色彩混合空間預覽錯誤
 * `[Mask]` 切換到烘焙模式後，幾何選取功能仍然有效
@@ -104,7 +104,7 @@ ht-degree: 0%
 * `[Paint Properties]` 在繪圖屬性視窗中按右鍵無法開啟預設的快顯選單
 * `[Project]` 即使專案未被修改，關閉時仍會出現儲存彈出視窗
 * `[Library]` Painter 有時會卡在生成環境地圖的縮圖上
-* `[Windows]``[Nvidia]`產生畫筆與材質預覽可產生 TDR
+* `[Windows]`&#x200B;`[Nvidia]`產生畫筆與材質預覽可產生 TDR
 * `[Mesh import]` 無法辨識錯誤的雙切線
 * 非方形資源在刷槽中使用時會被拉伸
 * 未能解碼內容

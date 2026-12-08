@@ -24,7 +24,7 @@ ht-degree: 0%
 
 * **改良介面**
 
-  **屬性視窗中的****多邊形填色**&#x200B;設定已重新調整，以更易操作。選項現在以按鍵排的形式顯示，讓切換模式更為快速。 新的提示圖示說明了每種模式的運作方式。
+  **屬性視窗中的**&#x200B;**多邊形填色**&#x200B;設定已重新調整，以更易操作。選項現在以按鍵排的形式顯示，讓切換模式更為快速。 新的提示圖示說明了每種模式的運作方式。
 
   ![](../assets/v12-2/v12_polyfill_panel.png)
 
@@ -64,7 +64,7 @@ ht-degree: 0%
 
 * **混合模式與透明度**
 
-  **多邊形填滿**&#x200B;工具現在支援所有混合模式，且與圖層堆疊中可用的模式相同。例如， **線性閃避（加** ）會把數值加到現有的，而不是替換它們。 除了不透明度滑桿外，這些模式也可在屬性&#x200B;****&#x200B;視窗的新&#x200B;**混合**&#x200B;區段中使用。****&#x200B;在材質&#x200B;**模式中**，混合模式會套用於材料區段中啟用&#x200B;****&#x200B;的所有通道。
+  **多邊形填滿**&#x200B;工具現在支援所有混合模式，且與圖層堆疊中可用的模式相同。例如， **線性閃避（加** ）會把數值加到現有的，而不是替換它們。 除了不透明度滑桿外，這些模式也可在屬性&#x200B;**&#x200B;**&#x200B;視窗的新&#x200B;**混合**&#x200B;區段中使用。**&#x200B;**&#x200B;在材質&#x200B;**模式中**，混合模式會套用於材料區段中啟用&#x200B;**&#x200B;**&#x200B;的所有通道。
 
   ![](../assets/v12-2/v12_polyfill_blending.png)
 
@@ -240,26 +240,26 @@ ht-degree: 0%
 
 **補充：**
 
-* &amp;lbrack;烘焙&amp;rbrack; 高多邊形匹配錯誤視覺化使用 Match-by-Name
+* &lbrack;烘焙&rbrack; 高多邊形匹配錯誤視覺化使用 Match-by-Name
 
 **已修正：**
 
-* &amp;lbrack;Crash&amp;rbrack; 匯出帶有相機名稱特殊符號的網格可能會導致當機
-* &amp;lbrack;當機&amp;rbrack;&amp;lbrack;已儲存搜尋&amp;rbrack;在選取已儲存查詢時展開函式庫清單
-* &amp;lbrack;Crash&amp;rbrack; 刪除包含特定圖層堆疊的圖層
+* &lbrack;Crash&rbrack; 匯出帶有相機名稱特殊符號的網格可能會導致當機
+* &lbrack;當機&rbrack;&lbrack;已儲存搜尋&rbrack;在選取已儲存查詢時展開函式庫清單
+* &lbrack;Crash&rbrack; 刪除包含特定圖層堆疊的圖層
 * 在單一 UV 島上繪製時的烘焙與籠子幾何孔洞
-* &amp;lbrack;烘焙&amp;rbrack;從繪圖籠模式切換到自動模式時籠子會消失
-* &amp;lbrack;Mac&amp;rbrack;&amp;lbrack;烘焙&amp;rbrack; 烘焙模式視窗中帶有籠子塗色的效能問題
-* &amp;lbrack;專案&amp;rbrack;即使專案未被修改，關閉時仍會出現「儲存」彈出視窗
-* &amp;lbrack;視窗&amp;rbrack;烘焙模式視窗底部的游標延遲
-* &amp;lbrack;引擎&amp;rbrack; GPU 裝置在重新計算特定層堆疊時遺失
-* &amp;lbrack;Mac&amp;rbrack;&amp;lbrack;OpenPBR&amp;rbrack; 視圖口中具有特定次表面半徑縮放值的紋理瑕疵
-* &amp;lbrack;Library&amp;rbrack; Painter 可能會卡在產生環境地圖的縮圖時
-* &amp;lbrack;Windows&amp;rbrack;&amp;lbrack;Nvidia&amp;rbrack; 產生筆刷與材質預覽可導致 TDR
-* &amp;lbrack;匯出&amp;rbrack; &amp;lbrack;USD&amp;rbrack; 在匯出 OpenPBR 專案/設定時，薄牆設定總是被停用
-* &amp;lbrack;匯出&amp;rbrack; 從使用 OpenPBR 從專案匯出的 Sbsar 最終包含 ASM 使用情況
-* &amp;lbrack;Python&amp;rbrack; 在 OpenPBR 變更後，會重複處理頻道清單
-* &amp;lbrack;Python&amp;rbrack;部分已棄用函式會發出警告，但不會說明其是誰
+* &lbrack;烘焙&rbrack;從繪圖籠模式切換到自動模式時籠子會消失
+* &lbrack;Mac&rbrack;&lbrack;烘焙&rbrack; 烘焙模式視窗中帶有籠子塗色的效能問題
+* &lbrack;專案&rbrack;即使專案未被修改，關閉時仍會出現「儲存」彈出視窗
+* &lbrack;視窗&rbrack;烘焙模式視窗底部的游標延遲
+* &lbrack;引擎&rbrack; GPU 裝置在重新計算特定層堆疊時遺失
+* &lbrack;Mac&rbrack;&lbrack;OpenPBR&rbrack; 視圖口中具有特定次表面半徑縮放值的紋理瑕疵
+* &lbrack;Library&rbrack; Painter 可能會卡在產生環境地圖的縮圖時
+* &lbrack;Windows&rbrack;&lbrack;Nvidia&rbrack; 產生筆刷與材質預覽可導致 TDR
+* &lbrack;匯出&rbrack; &lbrack;USD&rbrack; 在匯出 OpenPBR 專案/設定時，薄牆設定總是被停用
+* &lbrack;匯出&rbrack; 從使用 OpenPBR 從專案匯出的 Sbsar 最終包含 ASM 使用情況
+* &lbrack;Python&rbrack; 在 OpenPBR 變更後，會重複處理頻道清單
+* &lbrack;Python&rbrack;部分已棄用函式會發出警告，但不會說明其是誰
 
 ### 12.2.0
 
@@ -270,45 +270,45 @@ ht-degree: 0%
 **補充：**
 
 * 烘焙、籠子繪畫
-* &amp;lbrack;籠子繪製&amp;rbrack; 建立基本籠子繪圖介面
-* &amp;lbrack;籠子塗裝&amp;rbrack;新的籠子視覺化選項
-* &amp;lbrack;籠子塗裝&amp;rbrack;可編輯選取/填充工具
-* &amp;lbrack;籠子繪製&amp;rbrack;在工具列中顯示混合模式
-* &amp;lbrack;籠子塗裝&amp;rbrack;HDR滑桿使用者介面變更
-* &amp;lbrack;籠子塗裝&amp;rbrack;視覺化著色器
-* &amp;lbrack;籠子塗裝&amp;rbrack;重設堆疊選項
+* &lbrack;籠子繪製&rbrack; 建立基本籠子繪圖介面
+* &lbrack;籠子塗裝&rbrack;新的籠子視覺化選項
+* &lbrack;籠子塗裝&rbrack;可編輯選取/填充工具
+* &lbrack;籠子繪製&rbrack;在工具列中顯示混合模式
+* &lbrack;籠子塗裝&rbrack;HDR滑桿使用者介面變更
+* &lbrack;籠子塗裝&rbrack;視覺化著色器
+* &lbrack;籠子塗裝&rbrack;重設堆疊選項
 * 多邊形填色工具的改進
-* &amp;lbrack;多邊形填充&amp;rbrack; 新增多邊形補丁
-* &amp;lbrack;多邊形填充&amp;rbrack; 新增多邊形迴圈
-* &amp;lbrack;多邊形填充&amp;rbrack;對稱性支援，包含迴圈/補丁
-* &amp;lbrack;多邊形填充&amp;rbrack;對稱邊緣預覽
-* &amp;lbrack;多邊形填色&amp;rbrack; 移除帶有迴圈與部分迴圈的三角形
-* &amp;lbrack;多邊形填色&amp;rbrack;線框僅在啟用的貼圖集中可見
-* &amp;lbrack;多邊形填滿&amp;rbrack;不可點擊三角形上的紅色邊緣高亮
-* &amp;lbrack;多邊形填充&amp;rbrack;不要停用填色模式選項
-* &amp;lbrack;多邊形填充&amp;rbrack; 允許使用多邊形填充設定所有通道屬性
-* &amp;lbrack;多邊形填色&amp;rbrack;恢復先前描邊與多邊形填色相關的操作
-* &amp;lbrack;多邊形填充&amp;rbrack;在非啟用材質集上顯示禁止的游標
-* &amp;lbrack;多邊形填色&amp;rbrack; ALT 即時預覽
-* &amp;lbrack;多邊形填充&amp;rbrack;臨時切換至Polyloop的捷徑（SHIFT+A）
-* &amp;lbrack;Viewport&amp;rbrack; 顯示紋理組 / UV Tile 選取高亮
-* &amp;lbrack;Viewport&amp;rbrack; 在即時視窗中新增對「訂單無關透明度」的支援
-* &amp;lbrack;顯示設定&amp;rbrack; 重新組織顯示設定為新群組
-* &amp;lbrack;工具&amp;rbrack; 新增筆刷筆觸加法混合的支援
-* &amp;lbrack;工具&amp;rbrack; 新增多邊形填色的加法混合支援
-* &amp;lbrack;USD&amp;rbrack;匯出的美元與不透明度地圖在 Arnold 中全部呈現透明
-* &amp;lbrack;Nvidia&amp;rbrack; 新增關於最新 Nvidia 驅動程式（616.56 至 617.14）的警告
+* &lbrack;多邊形填充&rbrack; 新增多邊形補丁
+* &lbrack;多邊形填充&rbrack; 新增多邊形迴圈
+* &lbrack;多邊形填充&rbrack;對稱性支援，包含迴圈/補丁
+* &lbrack;多邊形填充&rbrack;對稱邊緣預覽
+* &lbrack;多邊形填色&rbrack; 移除帶有迴圈與部分迴圈的三角形
+* &lbrack;多邊形填色&rbrack;線框僅在啟用的貼圖集中可見
+* &lbrack;多邊形填滿&rbrack;不可點擊三角形上的紅色邊緣高亮
+* &lbrack;多邊形填充&rbrack;不要停用填色模式選項
+* &lbrack;多邊形填充&rbrack; 允許使用多邊形填充設定所有通道屬性
+* &lbrack;多邊形填色&rbrack;恢復先前描邊與多邊形填色相關的操作
+* &lbrack;多邊形填充&rbrack;在非啟用材質集上顯示禁止的游標
+* &lbrack;多邊形填色&rbrack; ALT 即時預覽
+* &lbrack;多邊形填充&rbrack;臨時切換至Polyloop的捷徑（SHIFT+A）
+* &lbrack;Viewport&rbrack; 顯示紋理組 / UV Tile 選取高亮
+* &lbrack;Viewport&rbrack; 在即時視窗中新增對「訂單無關透明度」的支援
+* &lbrack;顯示設定&rbrack; 重新組織顯示設定為新群組
+* &lbrack;工具&rbrack; 新增筆刷筆觸加法混合的支援
+* &lbrack;工具&rbrack; 新增多邊形填色的加法混合支援
+* &lbrack;USD&rbrack;匯出的美元與不透明度地圖在 Arnold 中全部呈現透明
+* &lbrack;Nvidia&rbrack; 新增關於最新 Nvidia 驅動程式（616.56 至 617.14）的警告
 * 新增新的「mesh_uv_neighbor」引擎地圖輸入
 * 將烘焙工具更新至 3.23.0 版本
 * 將 Substance 引擎更新至版本 9.6.1
 
 **已修正：**
 
-* &amp;lbrack;烘焙&amp;rbrack; 環境遮蔽 忽略網格名稱的背面無法正常運作
-* &amp;lbrack;烘焙&amp;rbrack; &amp;lbrack;AMD&amp;rbrack; 在使用高多邊形網格烘焙時裝置遺失
-* &amp;lbrack;Performances&amp;rbrack; Painter 會搶走 VRAM 的使用
-* &amp;lbrack;視窗&amp;rbrack; 在 HDPI 螢幕上開啟專案時缺少紋理
-* &amp;lbrack;工具&amp;rbrack;在遮色片中繪製時，混合模式會呈灰色顯示
+* &lbrack;烘焙&rbrack; 環境遮蔽 忽略網格名稱的背面無法正常運作
+* &lbrack;烘焙&rbrack; &lbrack;AMD&rbrack; 在使用高多邊形網格烘焙時裝置遺失
+* &lbrack;Performances&rbrack; Painter 會搶走 VRAM 的使用
+* &lbrack;視窗&rbrack; 在 HDPI 螢幕上開啟專案時缺少紋理
+* &lbrack;工具&rbrack;在遮色片中繪製時，混合模式會呈灰色顯示
 * 匯出網路後未刪除的暫存資料夾
-* &amp;lbrack;USD&amp;rbrack; 匯出的 USD 幾何體沿著 UV 邊界分割
-* &amp;lbrack;USD&amp;rbrack; 在載入畸形 USDz 時凍結
+* &lbrack;USD&rbrack; 匯出的 USD 幾何體沿著 UV 邊界分割
+* &lbrack;USD&rbrack; 在載入畸形 USDz 時凍結
