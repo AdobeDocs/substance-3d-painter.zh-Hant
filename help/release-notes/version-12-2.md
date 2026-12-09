@@ -94,7 +94,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
-> 欲了解更多關於多邊形填滿工具的&#x200B;**資訊，請參閱[專門的文件頁面](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/painting/paint-tools/polygon-fill)。**
+> 欲了解更多關於多邊形填滿工具的&#x200B;**資訊，請參閱[專門的文件頁面](https://experienceleague.adobe.com/zh-hant/docs/substance-3d-painter/using/painting/paint-tools/polygon-fill)。**
 
 ### 烘焙模式中的新籠子上色
 
@@ -156,7 +156,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
-> 想了解更多烘焙相關資訊，請參閱 [專門的說明文件頁面](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/baking/baking)。
+> 想了解更多烘焙相關資訊，請參閱 [專門的說明文件頁面](https://experienceleague.adobe.com/zh-hant/docs/substance-3d-painter/using/baking/baking)。
 
 ### 視窗中的新材質集高亮顯示
 
@@ -226,7 +226,7 @@ ht-degree: 0%
 
   `mesh_uv_neighbor`新增了 Substance 材質與濾波器的引擎地圖輸入。它作為 UV 平流紋理，用來尋找 UV 島接縫的另一側。 它的紅通道和綠色通道儲存用來穿越 UV 縫隙到達鄰近像素的紫外線平流。
 
-  如需更多關於這些引擎貼圖的資訊，請參閱 [專門的文件頁面](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input)。
+  如需更多關於這些引擎貼圖的資訊，請參閱 [專門的文件頁面](https://experienceleague.adobe.com/zh-hant/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input)。
 
 ## 發行說明
 
